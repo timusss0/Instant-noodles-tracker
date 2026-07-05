@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-pink-soft: #fff0f5;
+  --color-brand-pink-medium: #ffb6c1;
+  --color-brand-pink-dark: #ff69b4;
+  --color-brand-pink-accent: #ff1493;
+  --color-brand-yellow: #fffacd;
+}
+
+@keyframes pulse-gentle {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.animate-pulse-gentle {
+  animation: pulse-gentle 2s infinite ease-in-out;
+}
+
+.animate-wiggle {
+  animation: wiggle 0.5s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: float 3s infinite ease-in-out;
+}
+
+:root {
+  --background: #fff5f7;
+  --foreground: #4a2830;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-image: radial-gradient(#ffd1dc 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
